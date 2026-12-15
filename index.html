@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="CPOrp_E7pahU4GJDHQ5IJ9TUyXAJhbbtv8IVYx838Ys" />
-  <title>UnicornWindowView v1.1.0 — BVE Trainsim 6 / 5.8 + BveEX 2.0 外部表示プラグイン | LastNumber404</title>
-  <meta name="description" content="BVE Trainsim 6 / 5.8 + BveEX 2.0 向けの Unicorn式 C-ATS / 1号型ATS・32×16 LED ドットマトリクス・MTCforUnicorn 連動・速度計・電流計 外部表示支援プラグイン UnicornWindowView v1.1.0 の公式配布ページ。">
+  <title>UnicornWindowView v1.1.1 — BVE Trainsim 6 / 5.8 + BveEX 2.0 外部表示プラグイン | LastNumber404</title>
+  <meta name="description" content="BVE Trainsim 6 / 5.8 + BveEX 2.0 向けの Unicorn式 C-ATS / 1号型ATS・32×16 LED ドットマトリクス・MTCforUnicorn 連動・速度計・電流計 外部表示支援プラグイン UnicornWindowView v1.1.1 の公式配布ページ。">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,11 +29,11 @@
       <a href="#top" class="flex items-center gap-2.5 text-slate-100 hover:text-white transition">
         <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-teal-500 to-sky-600 text-xs font-extrabold text-slate-950 shadow-sm">UWV</span>
         <span class="text-sm sm:text-base font-bold tracking-tight">UnicornWindowView</span>
-        <span class="hidden sm:inline-flex items-center rounded-full border border-teal-500/30 bg-teal-500/10 px-2 py-0.5 text-xs font-semibold text-teal-300">v1.1.0</span>
+        <span class="hidden sm:inline-flex items-center rounded-full border border-teal-500/30 bg-teal-500/10 px-2 py-0.5 text-xs font-semibold text-teal-300">v1.1.1</span>
       </a>
       <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-300">
         <a href="#bveex-required" class="text-amber-300 hover:text-amber-200 transition">BveEX必須</a>
-        <a href="#whats-new" class="hover:text-teal-300 transition">v1.1.0 新機能</a>
+        <a href="#whats-new" class="hover:text-teal-300 transition">v1.1.1 新機能</a>
         <a href="#features" class="hover:text-teal-300 transition">主な特徴</a>
         <a href="#install" class="hover:text-teal-300 transition">導入・接続手順</a>
         <a href="#connect" class="hover:text-teal-300 transition">接続方式</a>
@@ -58,7 +58,7 @@
               本プラグインの動作には <span class="text-amber-300">BveEX 2.0</span> の導入が必須です
             </h1>
             <p class="text-sm text-slate-200 leading-relaxed max-w-3xl">
-              <strong class="text-white">UnicornWindowView v1.1.0</strong> は BveEX 拡張プラグイン（<code class="font-mono-code text-amber-200">UnicornWindowView.BveEX.dll</code>）として動作します。
+              <strong class="text-white">UnicornWindowView v1.1.1</strong> は BveEX 拡張プラグイン（<code class="font-mono-code text-amber-200">UnicornWindowView.BveEX.dll</code>）として動作します。
               単体では動作しないため、あらかじめ <strong class="text-amber-200">BveEX 2.0（v2.0.50204.1 以降）</strong> を導入し、BVE の「設定」→「入力デバイス」で <code class="font-mono-code text-teal-300">BveEx.Caller.InputDevice</code> を有効化してください。
             </p>
           </div>
@@ -75,14 +75,14 @@
       </div>
     </section>
 
-    <!-- 2. v1.1.0 新機能セクション -->
+    <!-- 2. v1.1.1 新機能セクション -->
     <section id="whats-new" class="pt-8 sm:pt-10">
       <div class="rounded-2xl border border-teal-500/30 bg-slate-900/75 p-6 sm:p-8 shadow-xl">
         <div class="border-b border-slate-800 pb-4">
           <div class="inline-flex items-center gap-2 rounded-full border border-teal-500/30 bg-teal-500/10 px-3 py-1 text-xs font-bold text-teal-300 mb-2">
-            NEW RELEASE — v1.1.0 正式版
+            NEW RELEASE — v1.1.1 正式版
           </div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">v1.1.0 の主な新機能・アップデート内容</h2>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">v1.1.1 の主な新機能・アップデート内容</h2>
         </div>
 
         <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -104,7 +104,7 @@
             </div>
             <h3 class="text-base font-bold text-white">32×16 LED ドットマトリクス &amp; パターン速度表示</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              実車の C-ATS 表示器を再現した 32×16 ドット×3段均等高さ LED マトリクス表示（緑・橙・赤の2パス発光）を新搭載。高視認の通常 UWV 表示ともワンタップ切替でき、停止P・速度P・制限・停P のパターン速度表示にも対応します。
+              実車の C-ATS 表示器を再現した 32×16 ドット×3段均等高さ LED マトリクス表示（緑・橙・赤の2パス発光）を新搭載。高視認の通常 UWV 表示ともワンタップ切替でき、停止P・速度P・制限・停P に加え、C_ATS.dll 準拠の信号現示照査速度（停止0 / 警戒29 / 注意49 / 減速79 / 抑速109 / 進行120 / 都営68 / 北総130・160）も統合表示します。
             </p>
           </div>
 
@@ -115,7 +115,7 @@
             </div>
             <h3 class="text-base font-bold text-white">公共無線LAN 自動遮断・有線専用化ガード</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              公衆Wi-Fi・パブリックネットワーク接続を自動検出し、Wi-Fi待受を遮断して <code class="font-mono-code text-teal-300">127.0.0.1</code> のみの有線（ADB）専用モードへ安全に自動切替します。複数ネットワークアダプタ環境にも対応しています。
+              公衆Wi-Fi・パブリックネットワーク接続を自動検出し、Wi-Fi待受を遮断して <code class="font-mono-code text-teal-300">127.0.0.1</code> のみの有線（ADB）専用モードへ安全に自動切替します。v1.1.1 では仮想アダプタ（WSL/Hyper-V/VPN等）除外および自宅 WPA2/WPA3 暗号化 Wi-Fi の誤検知防止に対応しました。
             </p>
           </div>
 
@@ -339,7 +339,7 @@
           <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-500 text-xs font-extrabold text-slate-950">2</span>
           <div class="text-sm text-slate-200 leading-relaxed">
             <strong class="text-white">ZIP のブロックを解除して展開：</strong>
-            ダウンロードした <code class="font-mono-code text-teal-300">UnicornWindowView_v1.1.0_Release.zip</code> を右クリック →「プロパティ」→「許可する」にチェック →「OK」を押してから展開します。
+            ダウンロードした <code class="font-mono-code text-teal-300">UnicornWindowView_v1.1.1_Release.zip</code> を右クリック →「プロパティ」→「許可する」にチェック →「OK」を押してから展開します。
           </div>
         </div>
         <div class="flex gap-4 rounded-xl border border-slate-800 bg-slate-900/60 p-4">
@@ -479,26 +479,27 @@
           <div>
             <div class="flex items-center justify-between gap-2 mb-2">
               <span class="rounded-full bg-teal-500/15 border border-teal-500/35 px-2.5 py-0.5 text-xs font-bold text-teal-300">TECHNICAL SPECIFICATION</span>
-              <span class="font-mono-code text-xs text-slate-400">PDF / 全6章・6ページ</span>
+              <span class="font-mono-code text-xs text-slate-400">PDF / 全7章・7ページ</span>
             </div>
-            <h3 class="text-lg font-extrabold text-white">UnicornWindowView v1.1.0 技術仕様書</h3>
+            <h3 class="text-lg font-extrabold text-white">UnicornWindowView v1.1.1 技術仕様書</h3>
             <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              プラグインの基本仕様から内蔵 HTTP サーバ・API、C_ATS.dll 地上子デコード、MTCforUnicorn 連動・32×16 LED ドットマトリクス、車掌弁非常制動、公衆 Wi-Fi 遮断・自動更新通知までを体系的にまとめた実装準拠の公式仕様書です。
+              初版リリース時と同一の公式仕様書フォーマットで、基本仕様・通信アーキテクチャ・電流計数値計算・C_ATS.dll 地上子＆信号照査・MTCforUnicorn 連動・32×16 LED マトリクス・車掌弁非常制動・セキュリティ＆自動更新通知までを完全網羅しています。
             </p>
             <ul class="mt-3 list-disc pl-5 space-y-1 text-xs text-slate-400">
               <li>第1章：基本仕様・動作環境・ファイル構成</li>
-              <li>第2章：内蔵 HTTP サーバ・Web 表示 API（/api/state 全53キー）</li>
-              <li>第3章：C_ATS.dll 地上子連携・運転支援補正仕様</li>
-              <li>第4章：MTCforUnicorn 連動・LED マトリクス・自動レンジ電流計</li>
-              <li>第5章：車掌ブザー監視・車掌弁非常制動仕様</li>
-              <li>第6章：セキュリティ・公衆 Wi-Fi 遮断・自動更新通知仕様</li>
+              <li>第2章：内蔵 HTTP サーバー・Web 表示 API・通信アーキテクチャ</li>
+              <li>第3章：電流計の数値計算仕様（性能曲線・デッドゾーン・8段階レンジ）</li>
+              <li>第4章：C_ATS.dll 地上子連携・信号現示照査・パターン速度表示仕様</li>
+              <li>第5章：MTCforUnicornCATS 連動・32×16 LED マトリクス表示仕様</li>
+              <li>第6章：車掌ブザー監視・車掌弁非常制動仕様</li>
+              <li>第7章：Wi-Fi セキュリティ・公衆 Wi-Fi 遮断・自動更新通知仕様</li>
             </ul>
           </div>
           <div class="mt-5 flex flex-wrap gap-2.5">
-            <a href="UnicornWindowView_v1.1.0_Specification.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-teal-500 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-slate-950 hover:bg-teal-400 transition">
+            <a href="UnicornWindowView_v1.1.1_Specification.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-teal-500 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-slate-950 hover:bg-teal-400 transition">
               仕様書 PDF を開く ↗
             </a>
-            <a href="UnicornWindowView_v1.1.0_Specification.pdf" download class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-800 transition">
+            <a href="UnicornWindowView_v1.1.1_Specification.pdf" download class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-800 transition">
               ダウンロード
             </a>
           </div>
@@ -511,7 +512,7 @@
               <span class="rounded-full bg-sky-500/15 border border-sky-500/35 px-2.5 py-0.5 text-xs font-bold text-sky-300">SETUP &amp; CONNECTION MANUAL</span>
               <span class="font-mono-code text-xs text-slate-400">PDF / 全5章・5ページ</span>
             </div>
-            <h3 class="text-lg font-extrabold text-white">UnicornWindowView v1.1.0 導入・接続説明書</h3>
+            <h3 class="text-lg font-extrabold text-white">UnicornWindowView v1.1.1 導入・接続説明書</h3>
             <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
               BveEX 2.0 導入から Android 有線接続（テザリングオフ・USB デバッグオン・ファイル転送/Android Auto）、iOS（Wi-Fi LAN / USB インターネット共有）、OBS・MTCforUnicorn 連動、トラブルシューティングまでを網羅した公式マニュアルです。
             </p>
@@ -524,10 +525,10 @@
             </ul>
           </div>
           <div class="mt-5 flex flex-wrap gap-2.5">
-            <a href="UnicornWindowView_v1.1.0_Setup_Manual.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-sky-500 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-slate-950 hover:bg-sky-400 transition">
+            <a href="UnicornWindowView_v1.1.1_Setup_Manual.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-sky-500 px-4 py-2.5 text-xs sm:text-sm font-extrabold text-slate-950 hover:bg-sky-400 transition">
               導入説明書 PDF を開く ↗
             </a>
-            <a href="UnicornWindowView_v1.1.0_Setup_Manual.pdf" download class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-800 transition">
+            <a href="UnicornWindowView_v1.1.1_Setup_Manual.pdf" download class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-950 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-200 hover:bg-slate-800 transition">
               ダウンロード
             </a>
           </div>
@@ -543,15 +544,15 @@
             <div class="inline-flex items-center gap-2 rounded-full bg-teal-500/15 border border-teal-500/35 px-3 py-0.5 text-xs font-bold text-teal-300">
               OFFICIAL RELEASE PACKAGE
             </div>
-            <h2 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">UnicornWindowView v1.1.0 をダウンロード</h2>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight">UnicornWindowView v1.1.1 をダウンロード</h2>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              同梱内容：<code class="font-mono-code text-teal-300">UnicornWindowView.BveEX.dll</code>（v1.1.0 正式版）、<code class="font-mono-code text-slate-300">README.txt</code>。<br>
+              同梱内容：<code class="font-mono-code text-teal-300">UnicornWindowView.BveEX.dll</code>（v1.1.1 正式版）、<code class="font-mono-code text-slate-300">README.txt</code>。<br>
               ※ 動作には <strong class="text-amber-300">BveEX 2.0（v2.0.50204.1 以降）</strong> が必須です。ダウンロード後、ZIP を右クリック →「プロパティ」→「許可する」にチェックを入れてから展開してください。
             </p>
           </div>
           <div class="shrink-0 w-full lg:w-auto">
-            <a href="UnicornWindowView_v1.1.0_Release.zip" download class="flex w-full lg:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-500 to-sky-500 px-6 py-4 text-sm sm:text-base font-extrabold text-slate-950 hover:from-teal-400 hover:to-sky-400 active:scale-[0.99] transition shadow-lg">
-              UnicornWindowView_v1.1.0_Release.zip をダウンロード
+            <a href="UnicornWindowView_v1.1.1_Release.zip" download class="flex w-full lg:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-500 to-sky-500 px-6 py-4 text-sm sm:text-base font-extrabold text-slate-950 hover:from-teal-400 hover:to-sky-400 active:scale-[0.99] transition shadow-lg">
+              UnicornWindowView_v1.1.1_Release.zip をダウンロード
             </a>
           </div>
         </div>
@@ -562,10 +563,20 @@
     <section id="changelog" class="pt-14">
       <h2 class="text-xl sm:text-2xl font-extrabold text-white tracking-tight mb-6">更新履歴</h2>
       <div class="space-y-4">
-        <div class="rounded-2xl border border-teal-500/30 bg-slate-900/70 p-5">
+        <div class="rounded-2xl border border-teal-500/40 bg-slate-900/80 p-5">
           <div class="flex items-center gap-2.5">
-            <span class="rounded-full bg-teal-500 px-2.5 py-0.5 text-xs font-extrabold text-slate-950">v1.1.0</span>
-            <span class="text-sm font-bold text-white">正式リリース（最新版）</span>
+            <span class="rounded-full bg-teal-500 px-2.5 py-0.5 text-xs font-extrabold text-slate-950">v1.1.1</span>
+            <span class="text-sm font-bold text-white">最新正式リリース（不具合修正・機能強化）</span>
+          </div>
+          <ul class="mt-3 list-disc pl-5 space-y-1 text-sm text-slate-300">
+            <li><strong class="text-white">公衆 Wi-Fi 遮断ガードの誤検知を修正</strong>（WSL / Hyper-V / VMware / VPN / Bluetooth 等の仮想アダプタを除外し、自宅の暗号化 WPA2/WPA3-Personal Wi-Fi は Windows 既定のパブリック判定でも正常接続可能に改善。日本語版 Windows 11 の <code class="font-mono-code text-slate-200">接続済み</code> 出力・QR コード物理 IP 最優先表示にも対応）</li>
+            <li><strong class="text-white">C-ATS 信号現示に対する速度照査をパターン表示へ統合</strong>（<code class="font-mono-code text-slate-200">C_ATS.dll</code> 準拠で停止 0 / 警戒 29 / 注意 49 / 減速 79・都営 68 / 抑速 109・都営 68 / 進行 120・都営 68 / 北総 130・160 km/h を地上子パターンと最小値比較してリアルタイム表示）</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl border border-slate-700/70 bg-slate-900/55 p-5">
+          <div class="flex items-center gap-2.5">
+            <span class="rounded-full bg-slate-600 px-2.5 py-0.5 text-xs font-extrabold text-slate-100">v1.1.0</span>
+            <span class="text-sm font-bold text-slate-200">大型アップデート</span>
           </div>
           <ul class="mt-3 list-disc pl-5 space-y-1 text-sm text-slate-300">
             <li><strong class="text-white">MTCforUnicornCATS 連動機能</strong>を追加（プラグイン稼働・USB 実機接続状態の自動検出、P5B5 物理ノッチ位置・表示灯の Web UI リアルタイム同期）</li>
@@ -623,7 +634,7 @@
 
   <footer class="border-t border-slate-800/80 bg-slate-950/80 py-8 text-center text-xs text-slate-500">
     <div class="mx-auto max-w-6xl px-4">
-      <p>UnicornWindowView v1.1.0 — Copyright &copy; 2026 LastNumber404</p>
+      <p>UnicornWindowView v1.1.1 — Copyright &copy; 2026 LastNumber404</p>
     </div>
   </footer>
 
