@@ -91,9 +91,9 @@
               <span>01</span>
               <span>実機連動機能</span>
             </div>
-            <h3 class="text-base font-bold text-white">MTCforUnicornCATS 連動（P5B5 実機同期）</h3>
+            <h3 class="text-base font-bold text-white">MTCforUnicornCATS 実機アニメーション連動</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              <code class="font-mono-code text-teal-300">MTCforUnicornCATS</code> プラグインの稼働状態と Multi Train Controller（USB 実機）の接続状態を自動検出し、物理 P5B5 カセットのノッチ位置（EB・B5〜B1・N・P1〜P5）および表示灯を Web UI 上へリアルタイム反映します。
+              <code class="font-mono-code text-teal-300">MTCforUnicornCATS</code> 適用済みかつ USB 実機が接続されている状態のみ、PS2 MTC P5B5 実機モニターの SVG アニメーション（物理ノッチ EB・B5〜B1・N・P1〜P5／レバーサ／戸閉・ATS 表示灯／ビットマスク）を自動表示しリアルタイム同期します。
             </p>
           </div>
 
@@ -148,7 +148,7 @@
             </div>
             <h3 class="text-base font-bold text-white">種別表示補正・車掌弁非常制動 &amp; 本体修正</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              直通時の種別表示欠落補正に加え、車掌ブザー未応答時および 10m 以上オーバーラン時の車掌弁非常制動を追加。路線・車両ファイル名非依存化および本体バグの全面修正を実施しました。
+              直通時の種別表示欠落補正に加え、車掌ブザー未応答時および車両性能ファイル（Parameters）・線路勾配から算出した最短非常制動停止距離による 10m 以上オーバーラン確定（誤通過防止）車掌弁非常制動を追加。路線・車両ファイル名非依存化および本体バグの全面修正を実施しました。
             </p>
           </div>
         </div>
@@ -491,7 +491,7 @@
               <li>第3章：電流計の数値計算仕様（性能曲線・デッドゾーン・8段階レンジ）</li>
               <li>第4章：C_ATS.dll 地上子連携・信号現示照査・パターン速度表示仕様</li>
               <li>第5章：MTCforUnicornCATS 連動・32×16 LED マトリクス表示仕様</li>
-              <li>第6章：車掌ブザー監視・車掌弁非常制動仕様</li>
+              <li>第6章：車掌ブザー監視・車掌弁非常制動（車両性能ファイル連携・誤通過防止）仕様</li>
               <li>第7章：Wi-Fi セキュリティ・公衆 Wi-Fi 遮断・自動更新通知仕様</li>
             </ul>
           </div>
@@ -571,6 +571,8 @@
           <ul class="mt-3 list-disc pl-5 space-y-1 text-sm text-slate-300">
             <li><strong class="text-white">公衆 Wi-Fi 遮断ガードの誤検知を修正</strong>（WSL / Hyper-V / VMware / VPN / Bluetooth 等の仮想アダプタを除外し、自宅の暗号化 WPA2/WPA3-Personal Wi-Fi は Windows 既定のパブリック判定でも正常接続可能に改善。日本語版 Windows 11 の <code class="font-mono-code text-slate-200">接続済み</code> 出力・QR コード物理 IP 最優先表示にも対応）</li>
             <li><strong class="text-white">C-ATS 信号現示に対する速度照査をパターン表示へ統合</strong>（<code class="font-mono-code text-slate-200">C_ATS.dll</code> 準拠で停止 0 / 警戒 29 / 注意 49 / 減速 79・都営 68 / 抑速 109・都営 68 / 進行 120・都営 68 / 北総 130・160 km/h を地上子パターンと最小値比較してリアルタイム表示）</li>
+            <li><strong class="text-white">有線接続（USB / ADB）でのスマホ読み込みフリーズを修正</strong>（HTTP/1.1 Keep-Alive・専用軽量スレッド処理・ヘッダ＋本文単一送信・LED ドット一括パス描画により待機ソケット詰まりと初期描画遅延を解消）</li>
+            <li><strong class="text-white">MTCforUnicornCATS 実機アニメーションの表示切替を最適化</strong>（プラグイン適用済みかつ実機接続時のみ PS2 MTC P5B5 実機 SVG アニメーションを自動表示し、接続切替時の画面スケール自動再計算に対応）</li>
           </ul>
         </div>
         <div class="rounded-2xl border border-slate-700/70 bg-slate-900/55 p-5">
