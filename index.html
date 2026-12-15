@@ -45,6 +45,19 @@
 
   <main class="mx-auto max-w-6xl px-4 sm:px-6 pb-20">
 
+    <!-- 0. 最上部: 車両データ・路線データ非改変の明記 -->
+    <section id="no-data-edit" aria-label="車両データ・路線データ非改変の明記" class="pt-6 sm:pt-8">
+      <div class="rounded-2xl border border-emerald-500/45 bg-gradient-to-r from-emerald-950/75 via-slate-900/95 to-teal-950/60 p-4 sm:p-5 shadow-lg">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-3">
+          <span class="inline-flex w-fit shrink-0 items-center rounded-full bg-emerald-500/20 border border-emerald-400/40 px-3 py-1 text-xs font-extrabold text-emerald-300">データ非改変ポリシー</span>
+          <p class="text-sm sm:text-[15px] leading-relaxed text-slate-100">
+            <strong class="text-emerald-300">本プラグインは、車両データ・路線データのいかなる編集も行いません。</strong>
+            BVE 実行時の状態取得・画面表示およびメモリ上の動作補助のみを行い、既存の車両データ・路線データ・シナリオファイル等への書き換え・改変は一切行いません。
+          </p>
+        </div>
+      </div>
+    </section>
+
     <!-- 1. 最上部: BveEX 導入必須バナー -->
     <section id="bveex-required" class="pt-6 sm:pt-8">
       <div class="rounded-2xl border-2 border-amber-500/50 bg-gradient-to-r from-amber-950/60 via-slate-900/90 to-red-950/40 p-5 sm:p-6 shadow-xl">
