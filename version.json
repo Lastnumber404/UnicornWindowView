@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "downloadUrl": "https://lastnumber404.github.io/UnicornWindowView/",
-  "notes": "v1.1.1: 公衆Wi-Fi遮断ガード誤検知修正、C-ATS信号現示照査速度パターン統合、有線接続(USB/adb reverse)読み込みフリーズ修正(HTTP/1.1 Keep-Alive対応)、MTCforUnicornCATS接続時のPS2 MTC P5B5実機アニメーション連動修正。"
+  "notes": "v1.1.2: Wi-Fi/LAN連動機能を廃止し有線専用化(127.0.0.1/::1ループバック限定)、始発駅・戸開中(戸閉灯消灯中)発車防止の汎用インターロック補正(DoorOpenInterlockGuard・路線データ非依存)を追加。"
 }
