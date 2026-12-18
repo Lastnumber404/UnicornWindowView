@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "downloadUrl": "https://lastnumber404.github.io/UnicornWindowView/",
-  "notes": "v1.1.2: Wi-Fi/LAN連動機能を廃止し有線専用化(127.0.0.1/::1ループバック限定)、始発駅・戸開中(戸閉灯消灯中)発車防止の汎用インターロック補正(DoorOpenInterlockGuard・路線データ非依存)を追加。"
+  "notes": "v1.1.3: 後退検知非常ブレーキ監視(-5.0km/h即時作動・レバーサ後以外)、電流計1M車=4主電動機(×4)自動換算・倍率切替(自動/×1/×4/×M車数)と力行・回生中0Aクリップ解消、およびWebController.BveEX非破壊連携・MTC実機/キーボード全入力経路での非常ブレーキ解除強化を追加。"
 }

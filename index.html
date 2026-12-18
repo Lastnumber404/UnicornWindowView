@@ -237,7 +237,7 @@
             </div>
             <h3 class="text-base font-bold text-white">後退検知 非常ブレーキ監視（-5.0 km/h 即時作動）</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
-              レバーサ「後」以外で速度が <code class="font-mono-code text-rose-300">-5.0 km/h</code> に達した瞬間に即時非常ブレーキを作動させます（-0〜-4.9 km/h は未動作）。車掌弁非常制動と同様に完全停車後の非常位置投入まで緩解不能で、右クリックメニューから ON/OFF 切替が可能です。
+              レバーサ「後」以外で速度が <code class="font-mono-code text-rose-300">-5.0 km/h</code> に達した瞬間に即時非常ブレーキを作動させます（-0〜-4.9 km/h は未動作）。車掌弁非常制動と同様に完全停車後の非常位置投入まで緩解不能で、MTC実機・キーボード（<code class="font-mono-code text-rose-300">/</code>・テンキー<code class="font-mono-code text-rose-300">/</code>・<code class="font-mono-code text-rose-300">.</code>・<code class="font-mono-code text-rose-300">Q</code>）・<code class="font-mono-code text-rose-300">WebController.BveEX</code> 併用時の全入力経路で確実に解除可能です（右クリックメニューから ON/OFF 切替対応）。
             </p>
           </div>
 
@@ -416,7 +416,7 @@
         <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
           <h3 class="text-base font-bold text-emerald-300">電流計倍率切替・後退検知 &amp; OBS 対応</h3>
           <p class="mt-2 text-sm text-slate-300 leading-relaxed">
-            1M車＝4主電動機の自動換算・倍率切替（150A〜3000A 自動レンジ）、後退検知非常ブレーキ監視（-5.0 km/h 即時作動）、OBS Studio ブラウザソース表示に対応します。
+            1M車＝4主電動機の自動換算・倍率切替（150A〜3000A 自動レンジ）、後退検知非常ブレーキ監視（-5.0 km/h 即時作動・<code class="font-mono-code text-slate-200">WebController.BveEX</code> 併用解除対応）、OBS Studio ブラウザソース表示に対応します。
           </p>
         </div>
       </div>
@@ -659,11 +659,12 @@
         <div class="rounded-2xl border border-teal-500/40 bg-slate-900/80 p-5">
           <div class="flex items-center gap-2.5">
             <span class="rounded-full bg-teal-500 px-2.5 py-0.5 text-xs font-extrabold text-slate-950">v1.1.3</span>
-            <span class="text-sm font-bold text-white">最新正式リリース（後退検知非常ブレーキ・電流計4主電動機換算・倍率切替）</span>
+            <span class="text-sm font-bold text-white">最新正式リリース（後退検知非常ブレーキ・電流計4主電動機換算・WebController.BveEX 連携対応）</span>
           </div>
           <ul class="mt-3 list-disc pl-5 space-y-1 text-sm text-slate-300">
             <li><strong class="text-white">後退検知 非常ブレーキ監視機能を追加</strong>（レバーサ「後」以外で速度が <code class="font-mono-code text-slate-200">-5.0 km/h</code> に達した瞬間に即時非常ブレーキ作動。<code class="font-mono-code text-slate-200">-0〜-4.9 km/h</code> は未動作。車掌弁非常制動と同様に完全停車後の非常位置投入まで緩解不能。右クリックメニューで ON/OFF 切替・Web UI デバッグ監視ランプおよび MTC 介入タグ対応）</li>
             <li><strong class="text-white">電流計の 1M車＝4主電動機（×4）自動換算・倍率切替・低電流域非クリップ化を実装</strong>（力行・電気ブレーキ中に <code class="font-mono-code text-slate-200">Current0.csv</code> の無負荷電流で 0A クリップされないよう修正し惰行中のみ適用。1主電動機定義車両（PeakMax &le; 250A）を 1M車換算へ自動補正し、右クリックメニューおよび Web UI 上部バーから「自動 / ×1 / ×4 / ×M車数」を即時切替可能）</li>
+            <li><strong class="text-white">WebController.BveEX 連携・全入力経路での非常ブレーキ解除強化＆安定化</strong>（<code class="font-mono-code text-slate-200">WebController.BveEX</code> 併用時に非常段投入がスキップされ後退検知 EB・車掌弁 EB・10m オーバーラン EB が解除できなくなる競合を、<code class="font-mono-code text-slate-200">WebController.BveEX.dll</code> 無改変の非破壊コマンド連携で解消し <code class="font-mono-code text-slate-200">Dispose()</code> 時に原状復帰。あわせて <code class="font-mono-code text-slate-200">MTCforUnicornCATS</code> 物理レバー直接同期（EB 中 30ms 高速ポーリング）、BveEX 2.0 <code class="font-mono-code text-slate-200">InputManager</code> / <code class="font-mono-code text-slate-200">KeyProvider</code> 両対応、キーボード（<code class="font-mono-code text-slate-200">/</code>・テンキー<code class="font-mono-code text-slate-200">/</code>・<code class="font-mono-code text-slate-200">.</code>・<code class="font-mono-code text-slate-200">Q</code>・BVE6 前面時 Win32 補助監視）、戸開中後退検知 EB の解除待ち保持、深夜 0 時跨ぎロールオーバー補正を実装）</li>
           </ul>
         </div>
         <div class="rounded-2xl border border-slate-700/70 bg-slate-900/55 p-5">
